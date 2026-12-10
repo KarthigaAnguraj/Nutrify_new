@@ -1,0 +1,13 @@
+{
+  "name": "nutrify",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix Nutrify-Backend install && npm --prefix Nutrify-Frontend install",
+    "seed": "npm --prefix Nutrify-Backend run seed",
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm --prefix Nutrify-Backend run dev\" \"npm --prefix Nutrify-Frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
